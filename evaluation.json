@@ -1,0 +1,131 @@
+[
+  {
+    "overrides": {
+      "known": "2026-06-01"
+    },
+    "relevant": [
+      "A1"
+    ]
+  },
+  {
+    "overrides": {},
+    "relevant": [
+      "A2"
+    ]
+  },
+  {
+    "overrides": {
+      "known": "2026-06-09"
+    },
+    "relevant": [
+      "A2",
+      "B1"
+    ]
+  },
+  {
+    "overrides": {
+      "topic": "NORTH"
+    },
+    "relevant": [
+      "A2"
+    ]
+  },
+  {
+    "overrides": {
+      "topic": "north hal"
+    },
+    "relevant": [
+      "A2"
+    ]
+  },
+  {
+    "overrides": {
+      "topic": "northern hall"
+    },
+    "relevant": [
+      "A2"
+    ]
+  },
+  {
+    "overrides": {
+      "topic": " hall "
+    },
+    "relevant": [
+      "A2"
+    ]
+  },
+  {
+    "overrides": {
+      "topic": "HALL NORTH"
+    },
+    "relevant": [
+      "A2"
+    ]
+  },
+  {
+    "overrides": {
+      "topic": "nort hall"
+    },
+    "relevant": [
+      "A2"
+    ]
+  },
+  {
+    "overrides": {
+      "topic": "north  hall"
+    },
+    "relevant": [
+      "A2"
+    ]
+  },
+  {
+    "overrides": {
+      "topic": "Northern HALL"
+    },
+    "relevant": [
+      "A2"
+    ]
+  },
+  {
+    "overrides": {
+      "topic": "north hll"
+    },
+    "relevant": [
+      "A2"
+    ]
+  },
+  {
+    "overrides": {
+      "known": "2026-05-29"
+    },
+    "relevant": [
+      "A1"
+    ]
+  },
+  {
+    "overrides": {
+      "known": "2026-06-07"
+    },
+    "relevant": [
+      "A1"
+    ]
+  },
+  {
+    "overrides": {
+      "topic": "museum"
+    },
+    "relevant": []
+  },
+  {
+    "overrides": {
+      "known": "2026-01-01"
+    },
+    "relevant": []
+  },
+  {
+    "overrides": {
+      "day": "2026-07-01"
+    },
+    "relevant": []
+  }
+]

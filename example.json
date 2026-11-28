@@ -1,0 +1,29 @@
+[
+  {
+    "id": "A1",
+    "series": "office",
+    "topic": "North Hall",
+    "value": "09:00",
+    "start": "2026-06-01",
+    "end": "2026-07-01",
+    "published": "2026-05-29"
+  },
+  {
+    "id": "A2",
+    "series": "office",
+    "topic": "North Hall",
+    "value": "11:00",
+    "start": "2026-06-01",
+    "end": "2026-07-01",
+    "published": "2026-06-08"
+  },
+  {
+    "id": "B1",
+    "series": "facilities",
+    "topic": "North Hall",
+    "value": "10:00",
+    "start": "2026-06-01",
+    "end": "2026-07-01",
+    "published": "2026-06-09"
+  }
+]
